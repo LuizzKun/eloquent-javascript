@@ -13,3 +13,6 @@ for(let row = 0; row< size; row++) {
 }
 
 console.log(board);
+
+
+
